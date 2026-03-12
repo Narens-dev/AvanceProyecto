@@ -22,6 +22,7 @@ La solución quedó organizada en una arquitectura monolítica ligera:
 
  
 5. Tecnologías utilizadas
+   
 4.1 Backend
 •	Python
 •	Flask
@@ -30,13 +31,14 @@ La solución quedó organizada en una arquitectura monolítica ligera:
 •	PyPDF2
 •	python-docx
 •	python-dotenv
+
 4.2 Frontend
 •	HTML
 •	CSS
 •	React JSX
 •	Fetch API
 •	Web Speech API
-6. Funcionalidades implementadas
+7. Funcionalidades implementadas
 •	Tutor socrático por materia.
 •	Chat con contexto por asignatura.
 •	Subida de archivos con lectura real del contenido.
@@ -47,21 +49,28 @@ La solución quedó organizada en una arquitectura monolítica ligera:
 •	Historial de tutorías y modo lectura.
 •	Botón de nueva tutoría para reiniciar sesión y contexto.
 •	Selección de modelos Gemini compatible con chat, evitando modelos TTS o preview no aptos.
+<img width="824" height="442" alt="image" src="https://github.com/user-attachments/assets/c96fbf2f-92ca-4d71-a3e2-e05fccfb6c35" />
+
  
-7. Mejoras realizadas durante el desarrollo
+8. Mejoras realizadas durante el desarrollo
 6.1 Flujo de archivos
 •	Se corrigió el comportamiento de subida automática del archivo.
 •	Se permitió adjuntar el archivo y escribir una pregunta antes de enviarlo.
 •	Se mejoró la construcción del mensaje al backend para que el contenido real del archivo se use en la tutoría.
-•	 
+<img width="900" height="471" alt="image" src="https://github.com/user-attachments/assets/2671ce15-a1c5-486d-a694-9cf3d56933c0" />
+
+
 6.2 Contexto de archivo
 •	Se guardó el contenido del archivo en sesión para permitir preguntas posteriores.
 •	Se limpió el contexto del archivo al cambiar de materia o iniciar una nueva tutoría.
+<img width="597" height="1350" alt="image" src="https://github.com/user-attachments/assets/a5efe4ec-f9c1-4b48-bc72-1190cf5d68cd" />
+
  
 6.3 Restricción por materia
 •	Se reforzó el prompt para mantener el foco en la materia activa.
 •	Si el archivo pertenece a otra materia, el tutor lo identifica y redirige la conversación sin abandonar el contexto académico correspondiente.
- 
+ <img width="900" height="427" alt="image" src="https://github.com/user-attachments/assets/10cef348-c61d-4cab-8240-0d01886554ce" />
+
 6.4 Audio
 •	Se eliminó la reproducción automática de las respuestas.
 •	Se añadió control global para evitar múltiples audios simultáneos.
@@ -111,17 +120,25 @@ O http:Localhost:5000
 11.	Adjuntar el documento.
 12.	Escribir una pregunta opcional sobre el archivo.
 13.	Enviar el mensaje.
+
+
 10.3 Uso del micrófono
 14.	Pulsar el botón +.
 15.	Seleccionar Hablar.
 16.	Realizar la consulta por voz.
 17.	Esperar la transcripción y envío al chat.
+
+
 10.4 Reproducción de audio
 18.	Pulsar Escuchar en una respuesta del asistente.
 19.	Pulsar Detener si se desea interrumpir el audio.
+
+
 10.5 Nueva tutoría
 20.	Pulsar el botón + Nueva Tutoría en la barra lateral.
 21.	Se reinicia el chat y el contexto de la sesión actual.
+
+
 13. Posibles mejoras futuras
 •	Persistencia del historial en base de datos.
 •	Soporte para más materias.
@@ -129,5 +146,7 @@ O http:Localhost:5000
 •	Despliegue en la nube.
 •	Panel administrativo.
 •	Mejoras visuales y experiencia de usuario.
+
+
 14. Conclusión
 El proyecto Socratix AI Tutor evolucionó desde una base de tutoría inteligente hasta una plataforma educativa más robusta, con soporte para múltiples formas de interacción, control de contexto académico y una arquitectura clara para demostración y crecimiento futuro.
