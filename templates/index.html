@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOCRATIX | Tutor IA</title>
+
+  <!-- Estilos globales (Paleta Cyber Violet) -->
+  <link rel="stylesheet" href="/static/css/styles.css" />
+
+  <!-- Lottie Player para la animación del avatar -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+  <!-- React 18 + ReactDOM via CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+  <!-- Babel: transforma JSX en el navegador (no necesitas Node.js) -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <!-- React monta toda la app aquí -->
+  <div id="root"></div>
+
+  <!-- Cargar componentes en orden: primero los hijos, luego el padre -->
+  <script type="text/babel" src="/static/js/components/Login.jsx"></script>
+  <script type="text/babel" src="/static/js/components/Avatar.jsx"></script>
+  <script type="text/babel" src="/static/js/components/Sidebar.jsx"></script>
+  <script type="text/babel" src="/static/js/components/Chat.jsx"></script>
+
+  <!-- app.jsx va de último porque usa todos los componentes anteriores -->
+  <script type="text/babel" src="/static/js/app.jsx"></script>
+</body>
+</html>
